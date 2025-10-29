@@ -1,0 +1,19 @@
+/* admin background using generated collage */
+html, body { height: 100%; }
+body {
+  background-image: url("/static/store/images/products_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* keep admin panels readable */
+#container, #content, .module, .app-list, .dashboard, .module.collapsible {
+  background-color: rgba(255,255,255,0.92);
+}
+
+/* header and sidebar slight opacity */
+#header, #branding, #user-tools {
+  background-color: rgba(255,255,255,0.95);
+}
